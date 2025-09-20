@@ -1,4 +1,4 @@
-# Well-Formed HTML Document Lab
+# NumberGuessingGame
 
 ## Learning Goals
 
