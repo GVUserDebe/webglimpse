@@ -1,4 +1,4 @@
-# NumberGuessingGame
+# AssemblyVisualizer
 
 ## Learning Goals
 
