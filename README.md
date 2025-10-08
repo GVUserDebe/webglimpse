@@ -1,4 +1,4 @@
-# AssemblyVisualizer
+# webglimpse
 
 ## Learning Goals
 
